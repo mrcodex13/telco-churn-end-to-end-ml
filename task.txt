@@ -1,0 +1,79 @@
+# Customer Churn Classification with MLflow – Project To-Do List
+
+## Phase 1: Dataset Collection and Preprocessing
+- [ ] 1. Download the IBM Telco Customer Churn dataset.
+- [ ] 2. Load the dataset using Pandas.
+- [ ] 3. Perform Exploratory Data Analysis (EDA).
+- [ ] 4. Check missing values and duplicate records.
+- [ ] 5. Analyze the distribution of the target variable (Churn).
+- [ ] 6. Perform data cleaning and preprocessing.
+- [ ] 7. Encode categorical variables.
+- [ ] 8. Scale numerical features wherever required.
+- [ ] 9. Split the dataset into 80% training and 20% testing data.
+
+## Phase 2: Model Development and Training
+- [ ] 10. Train a Logistic Regression classifier.
+- [ ] 11. Train a Random Forest classifier.
+- [ ] 12. Train an XGBoost classifier.
+- [ ] 13. Experiment with different hyperparameters.
+- [ ] 14. Evaluate models using Accuracy, Precision, Recall, F1-score and ROC-AUC.
+- [ ] 15. Generate confusion matrices and classification reports.
+
+## Phase 3: MLflow Experiment Tracking
+- [ ] 16. Install and configure MLflow.
+- [ ] 17. Create an MLflow experiment named Customer_Churn_Classification.
+- [ ] 18. Integrate MLflow tracking into the training pipeline.
+- [ ] 19. Log model parameters for every run.
+- [ ] 20. Log evaluation metrics for every run.
+- [ ] 21. Log artifacts for every run, including confusion matrices, classification reports, plots and trained models.
+- [ ] 22. Execute at least 20 MLflow runs with different model configurations and hyperparameters.
+- [ ] 23. Verify that all 20 runs are successfully recorded in MLflow.
+
+## Phase 4: MLflow UI and Experiment Comparison
+- [ ] 24. Launch the MLflow UI.
+- [ ] 25. Open the Customer_Churn_Classification experiment.
+- [ ] 26. View all 20 experiment runs.
+- [ ] 27. Compare model parameters and evaluation metrics.
+- [ ] 28. Identify the best-performing model.
+- [ ] 29. Capture screenshots of the MLflow experiment comparison.
+
+## Phase 5: MLflow Model Registry
+- [ ] 30. Register the best-performing model in the MLflow Model Registry.
+- [ ] 31. Name the registered model Customer_Churn_Predictor.
+- [ ] 32. Assign the alias champion to the best model version.
+- [ ] 33. Verify the registered model and its version in the Model Registry.
+- [ ] 34. Verify that the champion alias points to the correct model version.
+
+## Phase 6: Model Prediction Pipeline
+- [ ] 35. Load the champion model from the MLflow Model Registry.
+- [ ] 36. Prepare new customer data for prediction.
+- [ ] 37. Apply the same preprocessing used during training.
+- [ ] 38. Generate churn predictions using the registered model.
+- [ ] 39. Display whether the customer is likely to churn or stay.
+- [ ] 40. Test the prediction pipeline with multiple customer records.
+
+## Phase 7: Documentation and Final Deliverables
+- [ ] 41. Organize the complete project into a proper folder structure.
+- [ ] 42. Prepare a README.md file.
+- [ ] 43. Document dataset details and preprocessing steps.
+- [ ] 44. Document the models and hyperparameters used.
+- [ ] 45. Explain MLflow experiment tracking and the 20 runs.
+- [ ] 46. Include MLflow UI screenshots.
+- [ ] 47. Document the best model and its evaluation metrics.
+- [ ] 48. Document the Model Registry and champion alias.
+- [ ] 49. Provide instructions to execute the project.
+- [ ] 50. Verify that the complete project runs successfully from start to finish.
+
+## Final Requirements Checklist
+- [ ] Churn classification using Scikit-learn or XGBoost.
+- [ ] At least 20 MLflow experiment runs.
+- [ ] Parameters logged for every run.
+- [ ] Metrics logged for every run.
+- [ ] Artifacts logged for every run.
+- [ ] Experiments compared using MLflow UI.
+- [ ] Best model registered in Model Registry.
+- [ ] Champion alias assigned to the best model.
+- [ ] Working prediction pipeline.
+- [ ] Complete project documentation.
+
+Note: MLflow 3.x tracing and prompt versioning are additional GenAI capabilities mentioned for future relevance. They are not mandatory requirements for this churn-classification task.
