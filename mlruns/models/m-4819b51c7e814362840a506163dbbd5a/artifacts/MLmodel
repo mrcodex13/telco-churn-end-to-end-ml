@@ -1,0 +1,22 @@
+artifact_path: file:///C:/Users/karti/Desktop/new%20Project/mlruns/models/m-4819b51c7e814362840a506163dbbd5a/artifacts
+flavors:
+  python_function:
+    data: model.ubj
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.xgboost
+    python_version: 3.11.0
+  xgboost:
+    code: null
+    data: model.ubj
+    model_class: xgboost.sklearn.XGBClassifier
+    model_format: ubj
+    xgb_version: 3.2.0
+mlflow_version: 3.18.0
+model_id: m-4819b51c7e814362840a506163dbbd5a
+model_size_bytes: 173938
+model_uuid: m-4819b51c7e814362840a506163dbbd5a
+prompts: null
+run_id: d7b2c74162384ccd8a9167711f5b916d
+utc_time_created: '2026-12-11 00:08:44.521509'

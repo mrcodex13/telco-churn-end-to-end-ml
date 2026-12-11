@@ -1,0 +1,24 @@
+artifact_path: file:///C:/Users/karti/Desktop/new%20Project/mlruns/models/m-5ea8ac0362b24cbca91e4cbcf7c10c06/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.11.0
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.9.0
+    skops_trusted_types:
+    - sklearn.tree._tree.Tree
+mlflow_version: 3.18.0
+model_id: m-5ea8ac0362b24cbca91e4cbcf7c10c06
+model_size_bytes: 8049847
+model_uuid: m-5ea8ac0362b24cbca91e4cbcf7c10c06
+prompts: null
+run_id: e21b6e2b168a479b8b706d855e7be5c9
+utc_time_created: '2026-12-10 23:34:48.614209'
